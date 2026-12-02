@@ -1,7 +1,7 @@
 # ELATE: Elephant Flow-aware Learning-Accelerated Traffic Engineering in Large-Scale LEO Constellation
 
 ELATE is a scalable traffic engineering (TE) framework for large-scale LEO satellite constellations. By exploiting the heavy-tailed distribution of satellite traffic, ELATE decomposes demands into elephant and mice flows, offloading mice to static shortest paths and focusing GNN + Multi-Agent RL optimization on critical elephant flows. Simulation results on a Starlink constellation show that ELATE reduces MLU by 8–29% over baselines while yielding 11–3288× computational speedups.
-
+**Publication.** ELATE was accepted for publication in the proceedings of the 2026 IEEE 37th International Symposium on Personal, Indoor and Mobile Radio Communications (PIMRC), Singapore. Read the paper at [DOI: 10.1109/PIMRC69400.2026.11712048](https://doi.org/10.1109/PIMRC69400.2026.11712048).
 *Built upon [Teal](https://dl.acm.org/doi/10.1145/3603269.3604857) (ACM SIGCOMM '23).
 
 ## Installation
